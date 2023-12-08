@@ -7,14 +7,14 @@ Emner opdeles på flere måder:
 ## Programmeringssprog
 
 * [[C#]]
-* Python
-* Javascript / ECMAScript
-* SQL
-* C++
+* [[Python]]
+* [[Javascript / ECMAScript]]
+* [[SQL]]
+* [[C++]]
 
 
 ## Anvendelsesområde
-* Konsolprogrammer (tekst mode)
+* [[Konsolprogrammer (tekst mode)]]
 * Web
   * Frontend
     * html
