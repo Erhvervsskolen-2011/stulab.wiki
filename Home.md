@@ -2,11 +2,11 @@
 
 Her samles materialer, beskrivelser og info om projekter vi laver på stulab.erhvervskolen.2011.
 
-Her er emner opdelt på flere måder:
+Emner opdeles på flere måder:
 
 ## Programmeringssprog
 
-* C#
+* [[C#]]
 * Python
 * Javascript / ECMAScript
 * SQL
