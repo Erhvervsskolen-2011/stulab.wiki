@@ -19,7 +19,7 @@ Emner opdeles på flere måder:
   * Frontend
     * html
     * css
-    * dom/javascript
+    * [[dom/javascript]]
     * serverside
 * Game-Bots
 * Data-analyse
