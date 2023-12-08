@@ -9,9 +9,9 @@ En oplagt og en klar begyndelse er at registrere en eventhandler på et element.
 
 ## Kilder
 
-<https://www.nemprogrammering.dk/Tutorials/javascript-v2/4-DOM.php>
-<https://www.w3schools.com/js/js_htmldom.asp>
-<https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction>
+* <https://www.nemprogrammering.dk/Tutorials/javascript-v2/4-DOM.php>
+* <https://www.w3schools.com/js/js_htmldom.asp>
+* <https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction>
 
 ## Projektopgaver
 
