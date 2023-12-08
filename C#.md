@@ -8,6 +8,11 @@ C# sharp er både populært til undervisning i programmering, og meget velegnet 
 
 På stuLab benytter vi både egne intromaterialer, og [Bogen om C#](https://www.bogenomcsharp.dk/), [online version](https://mcronberg.github.io/bogenomcsharp/?utm_source=bogenomcsharp).
 
+Der findes en lang række gode materialer online, f.eks. 
+* <https://www.codecademy.com/>, 
+* <https://www.pluralsight.com/>,
+* https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft/
+
 Andre kilder...
 
 ## Opgaver
