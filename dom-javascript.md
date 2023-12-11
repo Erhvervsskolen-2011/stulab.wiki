@@ -7,6 +7,10 @@ Ved at tilgå sidens tags på denne måde kan man aflæse indhold og atributter.
 
 En oplagt og en klar begyndelse er at registrere en eventhandler på et element. F.eks en funktion der udføres hver gang man klikker på det med musen...
 
+## Demo
+
+* Den Røde Prik <https://github.com/Erhverskolen-2011/JavaScript_Red_dot>
+
 ## Kilder
 
 * <https://www.nemprogrammering.dk/Tutorials/javascript-v2/4-DOM.php>
