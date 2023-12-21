@@ -4,6 +4,8 @@
   * Variabler
   * Værdier
   * Operationer
+    * elementær tal
+    * elementær strenge
   * betingelser
     * if / else
     * switch 
@@ -16,7 +18,8 @@
   * algoritmer
 
 
-||C#|Python|JavaScript|LUA|SQL|
-|:-|:-|:-|:-|:-|:-|
-|||||||
-|||||||
+|                         | C#             | Python | JavaScript | LUA | 
+| :---------------------- | :------------- | :----- | :--------- | :-- | 
+| Begynder tal og strenge | J's kompendium |        |            |     | 
+| Tekst spil              |                | x      | x          |     | 
+|                         |                |        |            |     | 
