@@ -19,12 +19,7 @@ Vi kigger, for øjeblikket, på emnerne
 
 ## Anvendelsesområde
 * [[Konsolprogrammer (tekst mode)]]
-* Web
-  * Frontend
-    * html
-    * css
-    * [[dom/javascript]]
-    * serverside
+* [[Web]]
 * Game-Bots
 * Data-analyse
 * Data-pipelines
