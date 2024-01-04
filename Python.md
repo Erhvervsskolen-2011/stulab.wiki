@@ -36,7 +36,7 @@ print("Hej Verden")
 
 ## Det næste python program
 
-Programmet skal kunne sige "Hej" personlig, men så skal det vide hvem det er
+Programmet skal kunne sige "Hej" personlig, men så skal det vide hvem det er, den skal sige hej til.
 
 ```python
 navn = input("Hvad hedder du: ")
