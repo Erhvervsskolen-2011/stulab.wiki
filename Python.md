@@ -5,7 +5,7 @@ Der er diskutioner om hvor godt det er, men der er en del argumenter for fordele
 
 ### På Windows
 
-Gå til siden <python.org>
+Gå til siden <http://python.org>
 
 * download
 * installer
