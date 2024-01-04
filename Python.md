@@ -43,4 +43,6 @@ navn = input("Hvad hedder du: ")
 print("Hej", navn, "!")
 ```
 
+Så er vi godt igang!
+Du kan selv lige kigge lidt videre på <https://www.w3schools.com/python/>
 
