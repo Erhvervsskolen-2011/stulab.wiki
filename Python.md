@@ -22,3 +22,16 @@ Gå til <https://code.visualstudio.com/>
 * Install
 
 Åben (Visual Studio Code) Code.
+
+* vælg en mappe
+  * opret hvis du ikke har en allerede
+* opret en python-fil (klik på papir-ikon)
+* VS Code siger, at den har en udvidelse til python. Installer den!
+
+## Det første python program
+
+```python
+print("Hej Verden")
+```
+
+
