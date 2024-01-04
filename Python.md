@@ -28,10 +28,19 @@ Gå til <https://code.visualstudio.com/>
 * opret en python-fil (klik på papir-ikon)
 * VS Code siger, at den har en udvidelse til python. Installer den!
 
-## Det første python program
+## Det aller første python program
 
 ```python
 print("Hej Verden")
+```
+
+## Det næste python program
+
+Programmet skal kunne sige "Hej" personlig, men så skal det vide hvem det er
+
+```python
+navn = input("Hvad hedder du: ")
+print("Hej", navn, "!")
 ```
 
 
