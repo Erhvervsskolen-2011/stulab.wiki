@@ -17,6 +17,9 @@ Andre kilder...
 
 ## Opgaver
 
+### Projekter
+
+* Minestryger <https://github.com/Erhvervsskolen-2011/Minesweeper_text_oop>
 ...
 
 
