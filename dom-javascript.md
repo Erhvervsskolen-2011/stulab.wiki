@@ -10,6 +10,7 @@ En oplagt og en klar begyndelse er at registrere en eventhandler på et element.
 ## Demo
 
 * Den Røde Prik <https://github.com/Erhverskolen-2011/JavaScript_Red_dot>
+* Paralax_scroll_multi, paralell scrolling af flere overliggende div'er <https://github.com/Erhvervsskolen-2011/paralax_scroll_multi>
 
 ## Kilder
 
