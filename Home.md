@@ -7,6 +7,7 @@ Vi kigger, for øjeblikket, på emnerne
   * Programopbygning
 * Anvendelsesområder
 * Værktøjer
+* Systemopsætning
 
 ## Programmeringssprog
 
@@ -33,3 +34,12 @@ Vi kigger, for øjeblikket, på emnerne
 * Dokumentation
   * Find informationer
   * Dukumnntér selv dit arbejde
+
+## Systemopsætning
+
+* Installation af windows [TODO]
+* Installation af Linux [TODO]
+* Installation af Linux på Raspberry PI
+  * [[Installer RaspberryPiOs Headless]]
+    * Opsætning af systemet
+    * Fjerntilslutning i VisualStudio Code
