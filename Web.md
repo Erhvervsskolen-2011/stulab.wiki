@@ -32,4 +32,5 @@ Af populære stacks kan nævnes:
 
 Vi arbejder med en simpel stack, til introduktion, [[sEPE]] (simple, ExpressJS, PostgreSql, EJS )
 
-
+Jeg har et eksempel med stack og demo projekt på vej i [SimpleStack](https://github.com/Erhvervsskolen-2011/SimpleStack).  
+Det er __meget__ _under udvikling_ og blander f.eks. eksempel og struktur i et. [TODO: Følg op!]

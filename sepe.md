@@ -1,5 +1,7 @@
 # sEPE
 
+(simple, ExpressJS, PostgreSql, EJS )
+
 Ok. Det er en stack-definition jeg selv har fundet på :-)  
 Mest for at have et simplere udgangspunkt end den fulde stack.
 
