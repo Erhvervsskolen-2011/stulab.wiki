@@ -44,4 +44,4 @@ Vi kigger, for øjeblikket, på emnerne
     * Opsætning af systemet
     * Fjerntilslutning i VisualStudio Code
 * Nintendo DS
-  * [[Jailbraking]], når man åbner for mulighed forat køre programmer fra andre kilder end Nintendo selv
+  * [[Jailbraking_NDS]], når man åbner for mulighed forat køre programmer fra andre kilder end Nintendo selv
