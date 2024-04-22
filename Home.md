@@ -43,3 +43,5 @@ Vi kigger, for øjeblikket, på emnerne
   * [[Installer RaspberryPiOs Headless]]
     * Opsætning af systemet
     * Fjerntilslutning i VisualStudio Code
+* Nintendo DS
+  * [[tailbraking]]
