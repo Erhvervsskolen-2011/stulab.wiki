@@ -43,5 +43,7 @@ Vi kigger, for øjeblikket, på emnerne
   * [[Installer RaspberryPiOs Headless]]
     * Opsætning af systemet
     * Fjerntilslutning i VisualStudio Code
+  * Applikationer på RaspberryPi
+    * [[FM radio fra RaspberryPi]]
 * Nintendo DS
   * [[Jailbraking_NDS]], når man åbner for mulighed forat køre programmer fra andre kilder end Nintendo selv
